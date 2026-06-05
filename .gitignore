@@ -1,0 +1,4 @@
+node_modules/
+.streamlit/
+.env
+__pycache__/
